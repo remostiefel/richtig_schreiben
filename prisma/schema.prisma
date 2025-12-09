@@ -1,0 +1,105 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Student {
+  id        String   @id @default(cuid())
+  firstName String
+  lastName  String
+  grade     String?
+  notes     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  sessions  AnalysisSession[]
+  wordLists WordList[]
+
+  @@map("students")
+}
+
+model AnalysisSession {
+  id        String   @id @default(cuid())
+  studentId String
+  date      DateTime @default(now())
+  summary                String?
+  professionalAssessment String?
+  fundingRecommendation  String?
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+
+  student  Student           @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  attempts SpellingAttempt[]
+
+  @@map("analysis_sessions")
+}
+
+model SpellingWord {
+  id              String   @id @default(cuid())
+  word            String   @unique
+  contextSentence String?
+  createdAt       DateTime @default(now())
+
+  attempts SpellingAttempt[]
+
+  @@map("spelling_words")
+}
+
+model SpellingAttempt {
+  id          String   @id @default(cuid())
+  sessionId   String
+  wordId      String
+  writtenWord String
+  isCorrect   Boolean
+  createdAt   DateTime @default(now())
+
+  session AnalysisSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  word    SpellingWord    @relation(fields: [wordId], references: [id])
+  errors  Error[]
+
+  @@map("spelling_attempts")
+}
+
+model Error {
+  id          String @id @default(cuid())
+  attemptId   String
+  category    String // K1, K2, K3, K4
+  description String
+  correction  String
+
+  attempt SpellingAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+
+  @@map("errors")
+}
+
+model WordList {
+  id        String   @id @default(cuid())
+  studentId String
+  name      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  student Student         @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  entries WordListEntry[]
+
+  @@map("word_lists")
+}
+
+model WordListEntry {
+  id         String   @id @default(cuid())
+  listId     String
+  word       String
+  errorCount Int      @default(0)
+  createdAt  DateTime @default(now())
+
+  list WordList @relation(fields: [listId], references: [id], onDelete: Cascade)
+
+  @@map("word_list_entries")
+}
