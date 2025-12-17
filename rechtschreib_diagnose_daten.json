@@ -1,0 +1,138 @@
+[
+  {
+    "target_word": "Tomate",
+    "error_example": "Tmt",
+    "category_main": "Alphabetische Strategie",
+    "category_code_hsp": "AL",
+    "system_ref": "HSP",
+    "logic_analysis": "Skelettschreibung. Nur Konsonanten werden wahrgenommen, Vokale fehlen vollständig. Deutet auf fehlende lautliche Durchgliederung hin."
+  },
+  {
+    "target_word": "Blatt",
+    "error_example": "Bat",
+    "category_main": "Alphabetische Strategie",
+    "category_code_hsp": "AL",
+    "system_ref": "HSP",
+    "logic_analysis": "Konsonantencluster-Reduktion. Das /l/ im Anlautcluster /bl/ wird nicht verschriftlicht."
+  },
+  {
+    "target_word": "Bruder",
+    "error_example": "Bura",
+    "category_main": "Alphabetische Strategie",
+    "category_code_hsp": "AL",
+    "system_ref": "HSP",
+    "logic_analysis": "Sprossvokal. Einfügung eines Vokals, um die schwierige Konsonantenverbindung /br/ hörbar aufzulösen."
+  },
+  {
+    "target_word": "Markt",
+    "error_example": "Makt",
+    "category_main": "Alphabetische Strategie",
+    "category_code_hsp": "AL",
+    "system_ref": "HSP",
+    "logic_analysis": "Auslassung des /r/. Das /r/ wird nach dem Vokal vokalisiert gesprochen (Tiefschwa), das Kind hört und schreibt daher keinen Konsonanten r."
+  },
+  {
+    "target_word": "schnell",
+    "error_example": "schnel",
+    "category_main": "Orthografische Strategie",
+    "category_code_hsp": "OR",
+    "system_ref": "HSP / AFRA (KV)",
+    "logic_analysis": "Fehler bei der Schärfung. Nach kurzem Vokal fehlt die Konsonantenverdopplung (ll). Dies ist ein Regelfehler, kein Hörfehler."
+  },
+  {
+    "target_word": "Mutter",
+    "error_example": "Muter",
+    "category_main": "Orthografische Strategie",
+    "category_code_hsp": "OR",
+    "system_ref": "HSP / AFRA (KV)",
+    "logic_analysis": "Fehler bei der Schärfung. Doppelkonsonant (tt) nach kurzem Vokal fehlt."
+  },
+  {
+    "target_word": "Zahn",
+    "error_example": "Zan",
+    "category_main": "Orthografische Strategie",
+    "category_code_hsp": "OR",
+    "system_ref": "HSP / AFRA (LV)",
+    "logic_analysis": "Fehler bei der Dehnung. Das Dehnungs-h ist ein stummes Merkzeichen und wurde weggelassen."
+  },
+  {
+    "target_word": "Katze",
+    "error_example": "Kaze",
+    "category_main": "Orthografische Strategie",
+    "category_code_hsp": "OR",
+    "system_ref": "HSP",
+    "logic_analysis": "Regelfehler. Nach kurzem Vokal folgt tz statt z. Das Kind schreibt phonetisch korrekt, kennt aber die orthografische Konvention nicht."
+  },
+  {
+    "target_word": "Vater",
+    "error_example": "Fater",
+    "category_main": "Orthografische Strategie",
+    "category_code_hsp": "OR",
+    "system_ref": "HSP / AFRA (GP)",
+    "logic_analysis": "Graphemfehler/Merkwort. V klingt wie F. Da es keine Regel gibt, wann V steht, muss das Wort als Ganzes gemerkt werden."
+  },
+  {
+    "target_word": "Tiger",
+    "error_example": "Tieger",
+    "category_main": "Orthografische Strategie",
+    "category_code_hsp": "OR",
+    "system_ref": "HSP",
+    "logic_analysis": "Übergeneralisierung. Das Kind wendet die Regel 'langes i = ie' auf ein Fremdwort an, bei dem diese Regel nicht gilt."
+  },
+  {
+    "target_word": "Fahrrad",
+    "error_example": "Fahrad",
+    "category_main": "Morphematische Strategie",
+    "category_code_hsp": "MO",
+    "system_ref": "HSP",
+    "logic_analysis": "Wortzusammensetzung nicht erkannt. 'Fahr' + 'Rad'. Die Fuge (rr) wurde verschmolzen. Das Dehnungs-h ist jedoch vorhanden (orthografisch korrekt)."
+  },
+  {
+    "target_word": "Fahrrad",
+    "error_example": "Farat",
+    "category_main": "Alphabetische Strategie",
+    "category_code_hsp": "AL (korrekt) / OR (falsch)",
+    "system_ref": "HSP",
+    "logic_analysis": "Alphabetisch vollständig (alle Laute repräsentiert), aber orthografisch und morphematisch falsch. Es fehlen h, rr und d."
+  },
+  {
+    "target_word": "Fahrrad",
+    "error_example": "Fart",
+    "category_main": "Alphabetische Strategie",
+    "category_code_hsp": "AL",
+    "system_ref": "HSP",
+    "logic_analysis": "Alphabetisch unvollständig. Starke Reduktion der Wortstruktur."
+  },
+  {
+    "target_word": "Hund",
+    "error_example": "Hunt",
+    "category_main": "Morphematische Strategie",
+    "category_code_hsp": "MO",
+    "system_ref": "HSP / AFRA (WA)",
+    "logic_analysis": "Auslautverhärtung nicht beachtet. Kind schreibt nach Gehör (/t/ am Ende), leitet aber nicht vom Plural (Hunde) ab."
+  },
+  {
+    "target_word": "Mäuse",
+    "error_example": "Meuse",
+    "category_main": "Morphematische Strategie",
+    "category_code_hsp": "MO",
+    "system_ref": "HSP / AFRA (WU)",
+    "logic_analysis": "Umlautableitung fehlt. Kind schreibt phonetisch /eu/, erkennt aber den Stamm 'Maus' nicht (au -> äu)."
+  },
+  {
+    "target_word": "verliebt",
+    "error_example": "ferliebt",
+    "category_main": "Morphematische Strategie",
+    "category_code_hsp": "MO",
+    "system_ref": "HSP",
+    "logic_analysis": "Vorsilben-Erkennung fehlt. Der Baustein 'ver-' wird nicht als Morphem erkannt und phonetisch als 'fer' geschrieben."
+  },
+  {
+    "target_word": "Boot",
+    "error_example": "Bot",
+    "category_main": "Orthografische Strategie",
+    "category_code_hsp": "OR",
+    "system_ref": "HSP",
+    "logic_analysis": "Fehlendes Dehnungszeichen. Das doppelte Vokalzeichen (oo) wird nicht gesetzt."
+  }
+]

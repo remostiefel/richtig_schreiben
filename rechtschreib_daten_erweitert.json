@@ -1,0 +1,107 @@
+[
+  {
+    "target_word": "Fahrrad",
+    "error_example": "Varat",
+    "source_system": "SLRT-II (Salzburger Lese- und Rechtschreibtest)",
+    "category": "L-Fehler (Lauttreue Schreibung)",
+    "logic_explanation": "Phonetisch plausible Falschschreibung. Das Kind nutzt die Graphem-Phonem-Korrespondenz, hat aber keine orthografischen Einträge im mentalen Lexikon gespeichert (V/F Verwechslung, fehlendes h, fehlendes rr)."
+  },
+  {
+    "target_word": "Hexe",
+    "error_example": "Hekse",
+    "source_system": "SLRT-II (Salzburger Lese- und Rechtschreibtest)",
+    "category": "N-Fehler (Nicht-regelhafte Schreibung)",
+    "logic_explanation": "Das Wort enthält ein Ausnahme-Graphem (x), das phonetisch als /ks/ realisiert wird. 'Hekse' ist lauttreu richtig, aber orthografisch falsch, da x ein Merkelement ist."
+  },
+  {
+    "target_word": "Ball",
+    "error_example": "Bal",
+    "source_system": "FRESCH (Freiburger Rechtschreibschule)",
+    "category": "Strategie: Schwingen (Silbieren)",
+    "logic_explanation": "Fehler im Bereich Silbengelenk. Die Strategie 'Schwingen' (Bal-len) wurde nicht angewandt oder das schnelle Verschmelzen der Konsonanten wurde nicht gehört."
+  },
+  {
+    "target_word": "Korb",
+    "error_example": "Korp",
+    "source_system": "FRESCH (Freiburger Rechtschreibschule)",
+    "category": "Strategie: Verlängern",
+    "logic_explanation": "Auslautverhärtung. Das Kind schreibt, was es hört (/p/). Die Strategie 'Verlängern' (Kör-be) hätte gezeigt, dass es ein b sein muss."
+  },
+  {
+    "target_word": "Wald",
+    "error_example": "Walt",
+    "source_system": "FRESCH (Freiburger Rechtschreibschule)",
+    "category": "Strategie: Verlängern",
+    "logic_explanation": "Gleiches Prinzip wie bei Korb. Strategie 'Wäl-der' wurde nicht genutzt."
+  },
+  {
+    "target_word": "Träume",
+    "error_example": "Treume",
+    "source_system": "FRESCH (Freiburger Rechtschreibschule)",
+    "category": "Strategie: Ableiten",
+    "logic_explanation": "Das Kind schreibt phonetisch /eu/. Die Strategie 'Ableiten' (kommt von Traum -> au) wurde nicht genutzt."
+  },
+  {
+    "target_word": "Lehrer",
+    "error_example": "Lerer",
+    "source_system": "FRESCH (Freiburger Rechtschreibschule)",
+    "category": "Strategie: Merken",
+    "logic_explanation": "Das stumme h kann nicht durch Schwingen oder Ableiten hergeleitet werden. Es ist ein Merkwort."
+  },
+  {
+    "target_word": "muss",
+    "error_example": "mus",
+    "source_system": "Lernserver / DoRA",
+    "category": "s-Laut-Schreibung",
+    "logic_explanation": "Fehler nach kurzem Vokal. Das scharfe s (ss) wird nicht realisiert. Das Kind unterscheidet noch nicht zwischen stimmhaftem und stimmlosem s."
+  },
+  {
+    "target_word": "groß",
+    "error_example": "gros",
+    "source_system": "Lernserver / DoRA",
+    "category": "s-Laut-Schreibung (ß-Regel)",
+    "logic_explanation": "Nach langem Vokal oder Diphthong steht ß. Das Kind nutzt das Standard-s."
+  },
+  {
+    "target_word": "Vase",
+    "error_example": "Wase",
+    "source_system": "Linguistische Fehleranalyse (Phonologie)",
+    "category": "Phonologische Interferenz / Anlaut",
+    "logic_explanation": "Wahrnehmungsfehler. W und V (in Vase) klingen sehr ähnlich (beide stimmhaft im Anlaut in vielen Regionen). Das graphemische Wissen fehlt."
+  },
+  {
+    "target_word": "Angst",
+    "error_example": "Ankst",
+    "source_system": "Linguistische Fehleranalyse",
+    "category": "Koartikulation / Nasalverbindung",
+    "logic_explanation": "Der Laut /g/ wird nach /n/ oft fast wie /k/ gesprochen (Auslautverhärtung innerhalb des Wortes). Phonetisch logischer Fehler."
+  },
+  {
+    "target_word": "Löffel",
+    "error_example": "Löfel",
+    "source_system": "Gut1 (Grundwortschatz)",
+    "category": "Kurzer Vokal / Konsonantenverdopplung",
+    "logic_explanation": "Der kurze Vokal ö markiert die Notwendigkeit der Verdopplung. Wird oft übersehen, wenn das Kind 'Lö-fel' statt 'Löf-fel' silbiert."
+  },
+  {
+    "target_word": "laufen",
+    "error_example": "Laufen",
+    "source_system": "Syntaktische Analyse (Grammatik)",
+    "category": "Groß-/Kleinschreibung (Verben)",
+    "logic_explanation": "Übergeneralisierung. Das Kind schreibt das Verb groß, vielleicht weil es am Satzanfang stehen könnte oder 'wichtige' Wörter groß schreibt."
+  },
+  {
+    "target_word": "Abends",
+    "error_example": "abends",
+    "source_system": "Syntaktische Analyse (Grammatik)",
+    "category": "Groß-/Kleinschreibung (Nominalisierungen/Adverbien)",
+    "logic_explanation": "Wenn 'Abends' als Nomen am Satzanfang gebraucht wird, muss es groß geschrieben werden. Fehler oft kontextabhängig."
+  },
+  {
+    "target_word": "Stadt",
+    "error_example": "Stat",
+    "source_system": "Semantische/Orthografische Analyse",
+    "category": "Homophon-Fehler",
+    "logic_explanation": "Verwechslung mit 'statt'. Das Wort 'Stadt' ist ein Merkwort (dt), um es semantisch von der Präposition zu unterscheiden."
+  }
+]
